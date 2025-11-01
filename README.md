@@ -38,6 +38,10 @@ This is a Music School API built with NestJS framework, using TypeScript. The pr
 - Set WEB_URL to your frontend application URL
 - Never commit the actual `.env` file to version control
 
+## Postman collection
+
+Import `./music-school.postman_collection.json` to Postman to test the API.
+
 ## Modules
 
 ### Student module

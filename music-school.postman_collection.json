@@ -1,0 +1,504 @@
+{
+	"info": {
+		"_postman_id": "4fda1182-2512-4b4a-a810-84a387e7afc5",
+		"name": "Music school",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29713095"
+	},
+	"item": [
+		{
+			"name": "Students",
+			"item": [
+				{
+					"name": "Create student",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\n    \"user\": {\n        \"firstName\": \"Gordon\",\n        \"lastName\": \"Summer\",\n        \"password\": \"123456\"\n    },\n    \"instrument\": \"Bass Guitar\",\n    \"isActiveSubscription\": true\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/student",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Change student",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\n    \"instrument\": \"Drums\"\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/student/8c1f62c0-5eaf-41fa-aa6d-1ee347839ad2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student",
+								"8c1f62c0-5eaf-41fa-aa6d-1ee347839ad2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "All students",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/student",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete student",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/student/8c1f62c0-5eaf-41fa-aa6d-1ee347839ad2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student",
+								"8c1f62c0-5eaf-41fa-aa6d-1ee347839ad2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get student",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/student/216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student",
+								"216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get student lessons",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/student/216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c/lessons",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student",
+								"216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c",
+								"lessons"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get student teachers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/student/216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c/lessons",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student",
+								"216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c",
+								"lessons"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Teachers",
+			"item": [
+				{
+					"name": "Create teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\n    \"user\": {\n        \"firstName\": \"Adele\",\n        \"lastName\": \"Adkins\",\n        \"password\": \"123456\"\n    },\n    \"instrument\": \"Vocal\",\n    \"yearsOfExperience\": 5\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/teacher",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Change teacher",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "  {\n    \"user\": {\n        \"lastName\": \"Blue Adkins\"\n    }\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/teacher/9dc78c13-e3c6-46ba-93e8-3ed37b14a2ca",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher",
+								"9dc78c13-e3c6-46ba-93e8-3ed37b14a2ca"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "All teachers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/teacher",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete teacher",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/teacher/8c1f62c0-5eaf-41fa-aa6d-1ee347839ad2",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher",
+								"8c1f62c0-5eaf-41fa-aa6d-1ee347839ad2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get teacher",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/teacher/c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher",
+								"c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get teacher lessons",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/teacher/c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7/lessons",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher",
+								"c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7",
+								"lessons"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get teacher students",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/teacher/c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7/students",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"teacher",
+								"c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7",
+								"students"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Students to teachers",
+			"item": [
+				{
+					"name": "Connect student and teacher",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"studentId\": \"216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c\",\n    \"teacherId\": \"c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/student-to-teacher",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student-to-teacher"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Disconnect student and teacher",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/student-to-teacher/aeeaffd3-767a-4aae-afba-2ab35f985d88",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"student-to-teacher",
+								"aeeaffd3-767a-4aae-afba-2ab35f985d88"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Lessons",
+			"item": [
+				{
+					"name": "Create lesson",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"studentId\": \"216d1dd4-2e0d-47e3-aa55-1f6c8db0fa4c\",\n    \"teacherId\": \"c8d9fb6f-8c4b-4114-8a2e-c0749783dfd7\",\n    \"startTime\": \"2024-11-02 18:30:00\",\n    \"endTime\": \"2024-11-02 19:30:00\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:3000/lesson",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"lesson"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "All lessons",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "Delete lesson",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3000/lesson/991de6de-1058-43df-aced-75ec7ffc7615",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"lesson",
+								"991de6de-1058-43df-aced-75ec7ffc7615"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Approve lesson",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Teacher",
+								"value": "true",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/lesson/b6dafd15-9713-4d06-b877-9c5b4d9a39d9/approve",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"lesson",
+								"b6dafd15-9713-4d06-b877-9c5b4d9a39d9",
+								"approve"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Cancel lesson",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Teacher",
+								"value": "true",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:3000/lesson/b6dafd15-9713-4d06-b877-9c5b4d9a39d9/approve",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"lesson",
+								"b6dafd15-9713-4d06-b877-9c5b4d9a39d9",
+								"approve"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
