@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+dist
+coverage
+.git
+.gitignore
+.env
+.env.local
+.env.*.local
+README.md
+CLAUDE.md
+.prettierrc
+eslint.config.mjs
+.vscode
+.idea
+*.md
+test
